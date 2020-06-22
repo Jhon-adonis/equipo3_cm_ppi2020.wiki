@@ -1,1 +1,1 @@
-![](https://ibb.co/5rFhc8N)
+![](<a href="https://ibb.co/5rFhc8N"><img src="https://i.ibb.co/qN5Y1st/Espina-de-pescado3.png" alt="Espina-de-pescado3" border="0"></a>)
