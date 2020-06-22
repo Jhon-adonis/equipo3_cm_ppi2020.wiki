@@ -1,1 +1,1 @@
-![](<a href="https://ibb.co/m659WFp"><img src="https://i.ibb.co/HnTt8pZ/ppi-cm-2020.jpg" alt="ppi-cm-2020" border="0"></a> <a href="https://ibb.co/RHX9ZjP"><img src="https://i.ibb.co/VBFtrwD/ppi-cm-2020-1.jpg" alt="ppi-cm-2020-1" border="0"></a>)
+![](<a href="https://imgbb.com/"><img src="https://i.ibb.co/7KYfCJ1/PPI23.png" alt="PPI23" border="0"></a>)
