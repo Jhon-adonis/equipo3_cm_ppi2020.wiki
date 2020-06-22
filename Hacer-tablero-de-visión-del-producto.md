@@ -1,1 +1,1 @@
-](<a href="https://imgbb.com/"><img src="https://i.ibb.co/PNr7s0M/PPI50.png" alt="PPI50" border="0"></a>
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/PNr7s0M/PPI50.png" alt="PPI50" border="0"></a>
