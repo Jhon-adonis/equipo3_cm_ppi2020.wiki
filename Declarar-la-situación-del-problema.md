@@ -1,0 +1,1 @@
+Actualmente muchos trabajadores independientes y microempresas de Medellín llevan una mala administración de sus datos de venta, aquellos productos que ingresan y se venden, esto lleva a la posible pérdida de dinero.
