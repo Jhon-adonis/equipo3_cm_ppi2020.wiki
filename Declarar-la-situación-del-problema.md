@@ -1,1 +1,1 @@
-Actualmente trabajadores independientes y microempresas de Medellín llevan un registro desordenado de sus ventas a causa de los métodos poco prácticos que utilizan ocasionando que la información se pierda e incluso la perdida de dinero.
+Actualmente trabajadores independientes y microempresas de Medellín llevan un registro desordenado de sus ventas a causa de los métodos poco prácticos que utilizan ocasionando que la información se pierda e incluso la pérdida de dinero.
