@@ -1,1 +1,1 @@
-<a href="https://ibb.co/LnDyh3q"><img src="https://i.ibb.co/ZWRr10w/116134311-343844623306576-1294674490881605583-n.png" alt="116134311-343844623306576-1294674490881605583-n" border="0"></a>
+<a href="https://ibb.co/BPX3Wmt"><img src="https://i.ibb.co/W3b58Q6/Espina-de-pescado.jpg" alt="Espina-de-pescado" border="0"></a>
