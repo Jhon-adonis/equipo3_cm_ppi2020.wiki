@@ -3,7 +3,7 @@
 <a href="https://ibb.co/dpbvqHH"><img src="https://i.ibb.co/1XsN544/inicio-registro.png" alt="inicio-registro" border="0"></a>
 
 <a href="https://ibb.co/2g0YRZj"><img src="https://i.ibb.co/5BXxCK5/Factura-1.png" alt="Factura-1" border="0"></a>
-<a href="https://ibb.co/mBxFcgX"><img src="https://i.ibb.co/sPBJVz6/Factura-2.png" alt="Factura-2" border="0"></a><br /><a target='_blank' href='https://es.imgbb.com/'>como subir una pagina web a internet gratis html</a><br />
+<a href="https://ibb.co/mBxFcgX"><img src="https://i.ibb.co/sPBJVz6/Factura-2.png" alt="Factura-2" border="0"></a><br /><a target='_blank' href='https://es.imgbb.com/'></a><br />
 <a href="https://ibb.co/D7ThfnH"><img src="https://i.ibb.co/mHgk57V/Factura3.png" alt="Factura3" border="0"></a>
 <a href="https://ibb.co/NWB4Hh4"><img src="https://i.ibb.co/8PZhS3h/Factura-4.png" alt="Factura-4" border="0"></a>
 
