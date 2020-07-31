@@ -1,1 +1,1 @@
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/T4ZQWct/mapa-his-de-usu.jpg" alt="mapa-his-de-usu" border="0"></a>
+<a href="https://ibb.co/SsZHgVW"><img src="https://i.ibb.co/gjcQ8tH/mapa-historias-de-usuario.png" alt="mapa-historias-de-usuario" border="0"></a>
