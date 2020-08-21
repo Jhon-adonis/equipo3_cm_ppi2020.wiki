@@ -13,4 +13,3 @@
 
 <a href="https://ibb.co/TtRz5NH"><img src="https://i.ibb.co/WfFS1Rc/Productos.png" alt="Productos" border="0"></a>
 
-<a href="https://ibb.co/NjKHsYV"><img src="https://i.ibb.co/7WK6XyY/Ingresos-gastos.png" alt="Ingresos-gastos" border="0"></a>
