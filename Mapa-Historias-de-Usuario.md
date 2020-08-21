@@ -1,1 +1,1 @@
-<a href="https://ibb.co/fk5STGp"><img src="https://i.ibb.co/1r5n4Jq/Diagrama-en-blanco-P-gina-2.png" alt="Diagrama-en-blanco-P-gina-2" border="0"></a>
+<a href="https://ibb.co/kh75xb7"><img src="https://i.ibb.co/0f7mc47/Diagrama-en-blanco-P-gina-2-1.png" alt="Diagrama-en-blanco-P-gina-2-1" border="0"></a>
