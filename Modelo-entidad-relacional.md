@@ -1,1 +1,1 @@
-![file:///C:/Users/PC%20O1/Desktop/MER.png](file:///C:/Users/PC%20O1/Desktop/MER.png)
+<a href="https://ibb.co/BPX3Wmt"><img src="https://i.ibb.co/W3b58Q6/Espina-de-pescado.jpg" alt="Espina-de-pescado" border="0"></a>
