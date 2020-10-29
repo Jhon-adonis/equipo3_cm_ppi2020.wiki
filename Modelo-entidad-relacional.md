@@ -1,1 +1,1 @@
-<a href="https://ibb.co/BPX3Wmt"><img src="https://i.ibb.co/W3b58Q6/Espina-de-pescado.jpg" alt="Espina-de-pescado" border="0"></a>
+<a href="https://ibb.co/PgGvX1S"><img src="https://ibb.co/PgGvX1S" alt="Modelo-entidad-relación" border="0"></a>
