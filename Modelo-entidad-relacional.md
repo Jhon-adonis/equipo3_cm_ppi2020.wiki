@@ -1,1 +1,1 @@
-![Modelo](file:///C:/Users/PC%20O1/Desktop/MER.png)
+<a href="https:file:///C:/Users/PC%20O1/Desktop/MER.png"><img src="file:///C:/Users/PC%20O1/Desktop/MER.png" alt="file:///C:/Users/PC%20O1/Desktop/MER.png" border="0"></a>
