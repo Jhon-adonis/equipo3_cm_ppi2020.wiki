@@ -1,1 +1,1 @@
-<a href="https://ibb.co/PgGvX1S"><img src="https://ibb.co/PgGvX1S" alt="Modelo-entidad-relación" border="0"></a>
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/KWxp4V1/MER.png" alt="MER" border="0" /></a>
