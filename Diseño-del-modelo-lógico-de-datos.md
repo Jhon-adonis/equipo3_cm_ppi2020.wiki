@@ -1,1 +1,1 @@
-<a href="https://ibb.co/8g7pn4L"><img src="https://i.ibb.co/k2SfV6s/ME.png" alt="ME" border="0" /></a>
+<a href="https://ibb.co/p0mrdD7"><img src="https://i.ibb.co/5M7xLD0/Modelo-logico.png" alt="Modelo-logico" border="0" /></a>
